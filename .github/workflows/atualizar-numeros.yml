@@ -1,0 +1,35 @@
+name: Atualizar números do perfil
+
+on:
+  schedule:
+    - cron: "0 12 * * 1" # toda segunda, 9h em Brasília
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Buscar números
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python scripts/atualizar_numeros.py
+
+      - name: Commitar se mudou
+        run: |
+          if git diff --quiet; then
+            echo "Nenhum número mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: atualiza os números do perfil"
+          git push

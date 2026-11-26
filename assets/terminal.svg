@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" xml:space="preserve" role="img" aria-label="sincevoid: dev sênior, game dev no Roblox e professor no YouTube">
+  <defs>
+    <linearGradient id="void" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7F00FF"/>
+      <stop offset="1" stop-color="#E100FF"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; font-size: 15px; white-space: pre; }
+      .art { fill: url(#void); font-weight: 700; }
+      .k { fill: #C77DFF; font-weight: 700; }
+      .v { fill: #E6E6F0; }
+      .dim { fill: #6E6A86; }
+      .t { fill: #E6E6F0; font-weight: 700; }
+      .l { opacity: 0; animation: in .35s ease-out forwards; }
+      .cur { fill: #E100FF; animation: blink 1s steps(1) infinite; }
+      @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="880" height="420" rx="14" fill="#0D0B14"/>
+  <rect x=".5" y=".5" width="879" height="419" rx="13.5" fill="none" stroke="url(#void)" stroke-opacity=".55"/>
+
+  <!-- barra da janela -->
+  <circle cx="26" cy="24" r="6" fill="#FF5F57"/>
+  <circle cx="46" cy="24" r="6" fill="#FEBC2E"/>
+  <circle cx="66" cy="24" r="6" fill="#28C840"/>
+  <text x="440" y="29" text-anchor="middle" class="dim" style="font-size:13px">sincevoid — pwsh</text>
+
+  <!-- comando -->
+  <text x="30" y="70"><tspan class="k">❯</tspan><tspan class="v"> neofetch --me</tspan></text>
+
+  <!-- arte -->
+  <g class="art">
+    <text x="40" y="128">      .-"""""-.</text>
+    <text x="40" y="148">    .'  .---.  '.</text>
+    <text x="40" y="168">   /   /     \   \</text>
+    <text x="40" y="188">  |   |  void |   |</text>
+    <text x="40" y="208">   \   \     /   /</text>
+    <text x="40" y="228">    '.  '---'  .'</text>
+    <text x="40" y="248">      '-.....-'</text>
+  </g>
+
+  <!-- ficha -->
+  <g>
+    <text x="300" y="104" class="l" style="animation-delay:.2s"><tspan class="t">sincevoid</tspan><tspan class="dim">@</tspan><tspan class="t">brasil</tspan></text>
+    <text x="300" y="122" class="l dim" style="animation-delay:.3s">────────────────────────────────────────────────</text>
+    <text x="300" y="146" class="l" style="animation-delay:.45s"><tspan class="k">Faço</tspan><tspan class="v" x="400">jogos · sistemas · automações · IA</tspan></text>
+    <text x="300" y="170" class="l" style="animation-delay:.6s"><tspan class="k">Desde</tspan><tspan class="v" x="400">2017 · hoje dev sênior</tspan></text>
+    <text x="300" y="194" class="l" style="animation-delay:.75s"><tspan class="k">Alcance</tspan><tspan class="v" x="400"><!--n:visitas:curto-->30 mi+<!--/n--> visitas em jogo · <!--n:views:curto-->1,2 mi+<!--/n--> aulas assistidas</tspan></text>
+    <text x="300" y="218" class="l" style="animation-delay:.9s"><tspan class="k">Estúdio</tspan><tspan class="v" x="400">ex-dev da Anime Mix Studios (<!--n:membros:curto-->860 mil+<!--/n--> membros)</tspan></text>
+    <text x="300" y="242" class="l" style="animation-delay:1.05s"><tspan class="k">Roblox</tspan><tspan class="v" x="400">50+ jogos desde 2017 · Luau · roblox-ts</tspan></text>
+    <text x="300" y="266" class="l" style="animation-delay:1.2s"><tspan class="k">Back</tspan><tspan class="v" x="400">Python · Node.js · Django · discord.js</tspan></text>
+    <text x="300" y="290" class="l" style="animation-delay:1.35s"><tspan class="k">Front</tspan><tspan class="v" x="400">TypeScript · Astro · Tailwind · Cloudflare</tspan></text>
+    <text x="300" y="314" class="l" style="animation-delay:1.5s"><tspan class="k">IA</tspan><tspan class="v" x="400">Claude Code · agentes · MCP · skills</tspan></text>
+    <text x="300" y="338" class="l" style="animation-delay:1.65s"><tspan class="k">Agora</tspan><tspan class="v" x="400">automação fiscal · Miasma · skins pro Claude</tspan></text>
+  </g>
+
+  <!-- paleta -->
+  <g class="l" style="animation-delay:1.85s">
+    <rect x="300" y="358" width="28" height="14" rx="3" fill="#7F00FF"/>
+    <rect x="332" y="358" width="28" height="14" rx="3" fill="#9D00FF"/>
+    <rect x="364" y="358" width="28" height="14" rx="3" fill="#BB00FF"/>
+    <rect x="396" y="358" width="28" height="14" rx="3" fill="#E100FF"/>
+    <rect x="428" y="358" width="28" height="14" rx="3" fill="#FF5FD2"/>
+    <rect x="460" y="358" width="28" height="14" rx="3" fill="#E6E6F0"/>
+  </g>
+
+  <!-- prompt final -->
+  <text x="30" y="400"><tspan class="k">❯</tspan></text>
+  <rect x="46" y="388" width="9" height="16" class="cur"/>
+</svg>
