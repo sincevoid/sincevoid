@@ -25,7 +25,7 @@
     <td align="center" width="20%"><h1><!--n:visitas:curto-->30 mi+<!--/n--></h1>🎮 visitas em jogo<br>que ajudei a criar</td>
     <td align="center" width="20%"><h1><!--n:views:curto-->1,2 mi+<!--/n--></h1>🎓 aulas assistidas<br>no meu canal</td>
     <td align="center" width="20%"><h1>50+</h1>🧱 jogos e protótipos<br>criados no Roblox</td>
-    <td align="center" width="20%"><h1><!--n:membros:curto-->860 mil+<!--/n--></h1>👥 membros no estúdio<br>onde fui dev</td>
+    <td align="center" width="20%"><h1><!--n:membros:curto-->859 mil+<!--/n--></h1>👥 membros no estúdio<br>onde fui dev</td>
     <td align="center" width="20%"><h1><!--n:anos:anos-->9 anos<!--/n--></h1>🗓️ programando,<br>hoje como sênior</td>
   </tr>
 </table>
@@ -82,7 +82,7 @@
   <tr>
     <td valign="top">
       <h3>🐉 <a href="https://www.roblox.com/games/10723695195">Anime Evolution Simulator</a></h3>
-      Simulador de anime no Roblox que passou de <b><!--n:visitas:longo-->30 milhões<!--/n--> de visitas</b>. Fui um dos devs da <a href="https://www.roblox.com/communities/15746664/Anime-Mix-Studios">Anime Mix Studios</a>, estúdio com mais de <!--n:membros:longo-->860 mil<!--/n--> membros.
+      Simulador de anime no Roblox que passou de <b><!--n:visitas:longo-->30 milhões<!--/n--> de visitas</b>. Fui um dos devs da <a href="https://www.roblox.com/communities/15746664/Anime-Mix-Studios">Anime Mix Studios</a>, estúdio com mais de <!--n:membros:longo-->859 mil<!--/n--> membros.
       <br><br>
       <code>Luau</code> <code>Roblox Studio</code>
     </td>
