@@ -23,9 +23,9 @@
 <table>
   <tr>
     <td align="center" width="20%"><h1><!--n:visitas:curto-->30 mi+<!--/n--></h1>🎮 visitas em jogo<br>que ajudei a criar</td>
-    <td align="center" width="20%"><h1><!--n:views:curto-->1,2 mi+<!--/n--></h1>🎓 aulas assistidas<br>no meu canal</td>
+    <td align="center" width="20%"><h1><!--n:views:curto-->1,3 mi+<!--/n--></h1>🎓 aulas assistidas<br>no meu canal</td>
     <td align="center" width="20%"><h1>50+</h1>🧱 jogos e protótipos<br>criados no Roblox</td>
-    <td align="center" width="20%"><h1><!--n:membros:curto-->858 mil+<!--/n--></h1>👥 membros no estúdio<br>onde fui dev</td>
+    <td align="center" width="20%"><h1><!--n:membros:curto-->857 mil+<!--/n--></h1>👥 membros no estúdio<br>onde fui dev</td>
     <td align="center" width="20%"><h1><!--n:anos:anos-->9 anos<!--/n--></h1>🗓️ programando,<br>hoje como sênior</td>
   </tr>
 </table>
@@ -82,7 +82,7 @@
   <tr>
     <td valign="top">
       <h3>🐉 <a href="https://www.roblox.com/games/10723695195">Anime Evolution Simulator</a></h3>
-      Simulador de anime no Roblox que passou de <b><!--n:visitas:longo-->30 milhões<!--/n--> de visitas</b>. Fui um dos devs da <a href="https://www.roblox.com/communities/15746664/Anime-Mix-Studios">Anime Mix Studios</a>, estúdio com mais de <!--n:membros:longo-->858 mil<!--/n--> membros.
+      Simulador de anime no Roblox que passou de <b><!--n:visitas:longo-->30 milhões<!--/n--> de visitas</b>. Fui um dos devs da <a href="https://www.roblox.com/communities/15746664/Anime-Mix-Studios">Anime Mix Studios</a>, estúdio com mais de <!--n:membros:longo-->857 mil<!--/n--> membros.
       <br><br>
       <code>Luau</code> <code>Roblox Studio</code>
     </td>
@@ -97,7 +97,7 @@
 |---|---|
 | **2017** | 🌱 Comecei no RPG Maker e em outubro criei meu primeiro jogo no Roblox. Desde então foram mais de 50 |
 | **2022** | 🐉 Dev na Anime Mix Studios, onde o Anime Evolution Simulator passou de <!--n:visitas:longo-->30 milhões<!--/n--> de visitas. No mesmo ano criei o ReModule, meu framework em Luau |
-| **2023** | 🎓 Abri o canal [@sincedev](https://www.youtube.com/@sincedev) ensinando a criar jogo no Roblox do zero, que hoje passa de <!--n:views:longo-->1,2 milhão<!--/n--> de aulas assistidas |
+| **2023** | 🎓 Abri o canal [@sincedev](https://www.youtube.com/@sincedev) ensinando a criar jogo no Roblox do zero, que hoje passa de <!--n:views:longo-->1,3 milhão<!--/n--> de aulas assistidas |
 | **2025** | 🏠 Sites e automações pra uma rede de imobiliárias |
 | **2026** | 🧠 Sistemas pra empresa, automação fiscal e ferramentas com IA |
 
